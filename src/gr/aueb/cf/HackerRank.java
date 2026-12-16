@@ -11,7 +11,7 @@ import java.util.List;
  */
 public class HackerRank {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws IOException{
 
         Path file = Path.of("C:/tmp/students.txt");
         String content = null;
@@ -23,7 +23,7 @@ public class HackerRank {
         }
         System.out.println(content);
 
-        //Διαβαζω γραμμη γραμμη το αρχειο και σπαω τη γραμμη σε μικροτερα στρινγκσ
+        //Διαβαζω γραμμη γραμμη το αρχειο και σπαω τη γραμμη σε μικροτερα strings
         List<String> lines = null;
         try {
             lines = Files.readAllLines(file);
